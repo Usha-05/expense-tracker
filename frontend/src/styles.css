@@ -1,0 +1,11 @@
+body{font-family: Arial, sans-serif;background:#f4f6f8;color:#222;padding:20px}
+.container{max-width:950px;margin:0 auto}
+.card{background:white;padding:12px;border-radius:8px;margin:12px 0;box-shadow:0 2px 6px rgba(0,0,0,0.06)}
+.summary{display:flex;justify-content:space-between}
+.summary div{flex:1;text-align:center}
+ul{list-style:none;padding:0}
+li{display:flex;justify-content:space-between;padding:8px;border-bottom:1px solid #eee}
+li.expense span{color:#e74c3c}
+li.income span{color:#27ae60}
+button{cursor:pointer}
+.charts{display:flex;justify-content:space-between;gap:10px}
